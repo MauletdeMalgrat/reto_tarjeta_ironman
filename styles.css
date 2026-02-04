@@ -1,0 +1,31 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #9b1414;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.card {
+    margin: 50px;
+    border: 5px solid gold;
+    color: yellow;
+    text-align: center;
+    padding: 10px;
+
+}
+.card .avatar {
+    padding: 20px;
+
+}
+.card .name {
+    padding: 10px 20px
+}
+.card .description {
+    padding: 20px;
+}
